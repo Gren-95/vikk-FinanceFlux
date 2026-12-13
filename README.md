@@ -2,6 +2,22 @@
 
 FinanceFlux is a lightweight web-based accounting application built with [Bun](https://bun.sh/), Express, SQLite, and Handlebars. It features a simple Vue-powered frontend (via CDN) and aims to provide efficient and fast financial management for small businesses.
 
+![Bun](https://img.shields.io/badge/Bun-000000?logo=bun&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?logo=express&logoColor=white)
+![Handlebars](https://img.shields.io/badge/Handlebars-f0772b?logo=handlebarsdotjs&logoColor=white)
+![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?logo=vuedotjs&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?logo=playwright&logoColor=white)
+
+![FinanceFlux dashboard with invoice totals and recent invoices](docs/screenshots/dashboard.png)
+
+## 📸 Screenshots
+
+![Invoices table with three demo invoices](docs/screenshots/invoices.png)
+*Invoices list with VAT and totals.*
+
+![Customers table with three demo customers](docs/screenshots/customers.png)
+*Customers list.*
+
 ## ✅ Features
 
 * Lightweight accounting management
